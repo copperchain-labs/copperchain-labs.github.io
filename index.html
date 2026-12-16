@@ -348,7 +348,107 @@
     .pc-theme-switch-wrap {
       display: flex;
       justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
       margin-bottom: 16px;
+    }
+    .gallery-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .g-thumb {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #0b0e12;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      padding: 0;
+      text-align: left;
+      transition: transform 0.22s var(--ease), border-color 0.22s var(--ease);
+    }
+    .g-thumb:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-strong);
+    }
+    .g-thumb img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .g-thumb span {
+      padding: 8px 11px;
+      font-family: "Space Mono", monospace;
+      font-size: 10.5px;
+      color: #cbd5e1;
+      background: rgba(12, 16, 20, 0.92);
+    }
+    .mob-gallery-wrap {
+      margin-top: 40px;
+      padding: 26px;
+      border-radius: var(--radius-xl);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-card);
+    }
+    .mob-eq-feature {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin: 18px 0 18px;
+    }
+    .mob-eq-card {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background: #080a0e;
+      cursor: zoom-in;
+      padding: 0;
+      display: block;
+      width: 100%;
+      transition: transform 0.22s var(--ease), border-color 0.22s var(--ease);
+    }
+    .mob-eq-card:hover { transform: translateY(-2px); border-color: rgba(255,255,255,0.28); }
+    .mob-eq-card img { display: block; width: 100%; height: auto; }
+    .mob-mini-strip {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .mob-mini-card {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #090c10;
+      padding: 0;
+      cursor: zoom-in;
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      transition: transform 0.22s var(--ease), border-color 0.22s var(--ease);
+    }
+    .mob-mini-card:hover { transform: translateY(-2px); border-color: var(--border-strong); }
+    .mob-mini-card img { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; object-position: top; }
+    .mob-mini-card span {
+      padding: 7px 8px;
+      font-family: "Space Mono", monospace;
+      font-size: 10px;
+      color: #cbd5e1;
+      text-align: center;
+      background: rgba(12, 16, 20, 0.94);
+    }
+    @media (max-width: 980px) {
+      .gallery-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .mob-eq-feature { grid-template-columns: 1fr; }
+      .mob-mini-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 600px) {
+      .mob-mini-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     .pc-window {
       position: relative;
@@ -1060,31 +1160,51 @@
       </div>
 
       <div class="hero-meta-strip">
-        <span>Enchufás por USB y listo</span>
+        <span>v1.9.0 · Enchufás por USB y listo</span>
         <span>Sin drivers extra</span>
-        <span>20 temas visuales</span>
-        <span>Español · English · Português</span>
+        <span>Liquid Glass · Oscuro y Claro</span>
+        <span>Global EQ Pro-Q · ES / EN / PT</span>
       </div>
 
-      <!-- FULL-WIDTH PC EDITOR SCREENSHOT (FLAGSHIP THEMES: COBALTO NOCTURNO & PERGAMINO VINTAGE) -->
+      <!-- FULL-WIDTH PC EDITOR SCREENSHOT (LIQUID GLASS: MODO OSCURO & MODO CLARO) -->
       <div class="pc-stage reveal" id="pcStage">
         <div class="pc-theme-switch-wrap">
-          <div class="theme-switch" role="tablist" aria-label="Temas insignia en PC">
-            <button type="button" class="ts-btn active" id="btnPcDark" role="tab" aria-selected="true">Cobalto Nocturno</button>
-            <button type="button" class="ts-btn" id="btnPcVintage" role="tab" aria-selected="false">Pergamino Vintage</button>
+          <div class="theme-switch" role="tablist" aria-label="Modo visual en PC">
+            <button type="button" class="ts-btn active" id="btnPcDark" role="tab" aria-selected="true">Modo Oscuro</button>
+            <button type="button" class="ts-btn" id="btnPcVintage" role="tab" aria-selected="false">Modo Claro</button>
           </div>
         </div>
         <div class="pc-stage-glow" aria-hidden="true"></div>
         <div class="pc-window">
           <div class="pc-window-bar">
             <div class="win-dots" aria-hidden="true"><i></i><i></i><i></i></div>
-            <span class="win-title" id="pcWinTitle">Live Studio PC — 01-A LD TS MATCH DC30 · Cobalto Nocturno</span>
-            <button type="button" class="zoom-btn" id="pcZoomBtn" data-lightbox="assets/live-studio-pc.jpg" data-caption="Live Studio PC — Tema insignia Cobalto Nocturno con skins 3D y perillas al color de cada skin">
+            <span class="win-title" id="pcWinTitle">Live Studio v1.9.0 PC — 01-A Boutique Clean · Modo Oscuro</span>
+            <button type="button" class="zoom-btn" id="pcZoomBtn" data-lightbox="assets/live-studio-pc.jpg" data-caption="Live Studio v1.9.0 PC — Editor Liquid Glass Modo Oscuro con skins 3D, cables de estudio y perillas Hardware">
               ⤢ Ampliar
             </button>
           </div>
-          <button type="button" class="pc-shot-btn" id="pcShotBtn" data-lightbox="assets/live-studio-pc.jpg" data-caption="Live Studio PC — Tema insignia Cobalto Nocturno con skins 3D y perillas al color de cada skin" aria-label="Ampliar captura de Live Studio PC">
-            <img id="pcShotImg" src="assets/live-studio-pc.jpg" alt="Live Studio PC en Cobalto Nocturno editando un preset Match DC30" />
+          <button type="button" class="pc-shot-btn" id="pcShotBtn" data-lightbox="assets/live-studio-pc.jpg" data-caption="Live Studio v1.9.0 PC — Editor Liquid Glass Modo Oscuro con skins 3D, cables de estudio y perillas Hardware" aria-label="Ampliar captura de Live Studio PC">
+            <img id="pcShotImg" src="assets/live-studio-pc.jpg" alt="Live Studio v1.9.0 PC en Modo Oscuro editando 01-A Boutique Clean" />
+          </button>
+        </div>
+
+        <!-- PC FEATURE GALLERY STRIP -->
+        <div class="gallery-strip">
+          <button type="button" class="g-thumb" data-lightbox="assets/pc-eq-dark.jpg" data-caption="Global EQ Pro-Q de 4 Bandas — Curvas biquad RBJ, filtros LC/HC y nodos arrastrables">
+            <img src="assets/pc-eq-dark.jpg" alt="Global EQ Pro-Q PC" loading="lazy" />
+            <span>Global EQ Pro-Q</span>
+          </button>
+          <button type="button" class="g-thumb" data-lightbox="assets/pc-nam-dark.jpg" data-caption="Buscador TONE3000 + 32 Slots NAM A2 Lite y 20 User IRs en la GP-200">
+            <img src="assets/pc-nam-dark.jpg" alt="NAM y TONE3000 PC" loading="lazy" />
+            <span>NAM &amp; TONE3000</span>
+          </button>
+          <button type="button" class="g-thumb" data-lightbox="assets/pc-library-dark.jpg" data-caption="Librería de 256 Presets, Presets Offline, Nube Comunitaria y Backups completos">
+            <img src="assets/pc-library-dark.jpg" alt="Librería de Presets PC" loading="lazy" />
+            <span>Librería &amp; Backups</span>
+          </button>
+          <button type="button" class="g-thumb" data-lightbox="assets/pc-firmware-dark.jpg" data-caption="Actualizador Nativo de Firmware — Goaltoday Custom Mod, GP Forge, GP-Snap y Stock V1.8.2">
+            <img src="assets/pc-firmware-dark.jpg" alt="Actualizador de Firmware PC" loading="lazy" />
+            <span>Actualizador FW</span>
           </button>
         </div>
       </div>
@@ -1103,7 +1223,7 @@
                 <p>Instalador directo listo para usar</p>
               </div>
             </div>
-            <span class="ver-pill em">v1.8.1 · WINDOWS</span>
+            <span class="ver-pill em">v1.9.0 · WINDOWS</span>
           </div>
 
           <div class="ic-specs">
@@ -1169,48 +1289,48 @@
           <div class="bento-ico amber">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 12 16 8"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
           </div>
-          <h3>Skins 3D y Knobs al Color Real</h3>
-          <p>Cada amplificador, cabina y pedal tiene su propia skin 3D, perillas que giran en vivo pintadas con el color exacto de su skin, brillo de fondo a juego y estilo clásico GP-200 Stock.</p>
+          <h3>Skins 3D y Perillas Hardware / Clásico</h3>
+          <p>Cada amplificador, cabina y pedal cuenta con su skin 3D realista, cableado de estudio limpio y perillas Hardware o Clásico sincronizadas 1:1 entre PC y Android.</p>
         </div>
 
         <div class="bento-card">
           <div class="bento-ico">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h4l3-8 4 16 3-8h6"/></svg>
           </div>
-          <h3>TONE3000 + Reconocimiento de IR/NAM</h3>
-          <p>Buscá perfiles NAM A2 Lite, SnapTone e IRs directo desde la app con traducción automática. Al cargar IRs o NAM con nombre de marca (Match, Vox, Marshall, Fender...), aplica su skin 3D sola.</p>
+          <h3>Global EQ Pro-Q de 4 Bandas</h3>
+          <p>Ecualizador paramétrico global estilo estudio con rejilla logarítmica, curvas biquad RBJ, filtros Low/High Cut, nodos arrastrables de colores y curvas rápidas FOH/FRFR.</p>
         </div>
 
         <div class="bento-card">
           <div class="bento-ico sky">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><circle cx="7" cy="7" r="1" fill="currentColor"/><circle cx="7" cy="17" r="1" fill="currentColor"/></svg>
           </div>
-          <h3>5 Escenas, Dual Chain y Ficha Técnica</h3>
-          <p>Cambiá entre BASE y escenas A/B/C/D, exportá <code>.gpscene</code>, configurá cadenas paralelas Dual Chain y consultá al instante la emulación real y tips de cada bloque.</p>
+          <h3>Escenas, Dual Chain y TONE3000</h3>
+          <p>Dispará escenas BASE/A/B/C/D, ruteá carriles paralelos Dual Chain con Pan A/B y buscá capturas NAM A2 Lite e IRs (.wav) desde TONE3000 con un clic.</p>
         </div>
 
         <div class="bento-card">
           <div class="bento-ico">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6"/><path d="M12 16v6"/><path d="M4.93 4.93l4.24 4.24"/><path d="M14.83 14.83l4.24 4.24"/><circle cx="12" cy="12" r="4"/></svg>
           </div>
-          <h3>Conexión USB Automática</h3>
-          <p>Enchufás tu Valeton GP-200 por USB y Live Studio la reconoce y sincroniza al instante en Windows y Linux. Sin instalar drivers adicionales.</p>
+          <h3>Actualizador Nativo de Firmware</h3>
+          <p>Instalá Goaltoday Custom Mod (conservando tus NAMs), GP Forge, GP-Snap, Firmware Stock V1.8.2 o imágenes <code>.bin</code> verificadas con FRMW y SHA-256.</p>
         </div>
 
         <div class="bento-card">
           <div class="bento-ico crimson">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="13.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="10.5" r="2.5"/><circle cx="8.5" cy="7.5" r="2.5"/><circle cx="6.5" cy="12.5" r="2.5"/><path d="M12 22a10 10 0 1 1 10-10c0 2.2-1.8 4-4 4h-1.8a2 2 0 0 0-1.5 3.3c.6.7.3 2.7-2.7 2.7Z"/></svg>
           </div>
-          <h3>20 Temas de Estudio y Estilo Glass</h3>
-          <p>Desde Menta Eléctrica y OLED Oscuro hasta Crema Boutique y Fuego de Altar. Incluye cristal traslúcido atmosférico, 3 estilos de perillas y 3 idiomas (ES / EN / PT).</p>
+          <h3>Liquid Glass · Oscuro y Claro</h3>
+          <p>Diseño limpio de estudio con superficies traslúcidas, cambio instantáneo entre Modo Oscuro y Modo Claro, zoom PC (75%–130%) y 3 idiomas (ES / EN / PT).</p>
         </div>
 
         <div class="bento-card">
           <div class="bento-ico amber">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="3"/><path d="M6 10h2M10 10h2M14 10h4M7 14h10"/></svg>
           </div>
-          <h3>Flujo Rápido de Escenario</h3>
-          <p>Arrastrá bloques para reordenar la cadena de señal, usá <strong>Espacio</strong> para Tap Tempo, <strong>B</strong> para bypass rápido, comparación A/B y backups automáticos de tus presets.</p>
+          <h3>Drum Live 1/16, Backups y Privacidad</h3>
+          <p>Editá patrones de batería en rejilla 1/16 con guardado Flash CRC32, respaldá tus 256 presets + Escenas en <code>.zip</code> y trabajá con blindaje local sin exponer datos personales.</p>
         </div>
       </div>
     </section>
@@ -1224,36 +1344,36 @@
         <div class="phone-stage reveal" id="phoneStage">
           <div class="phone-stage-glow" aria-hidden="true"></div>
 
-          <div class="theme-switch" role="tablist" aria-label="Vista previa de tema en Android">
-            <button type="button" class="ts-btn active" id="btnPhoneDark" role="tab" aria-selected="true">Cobalto Nocturno</button>
-            <button type="button" class="ts-btn" id="btnPhoneLight" role="tab" aria-selected="false">Pergamino Vintage</button>
+          <div class="theme-switch" role="tablist" aria-label="Vista previa de modo en Android">
+            <button type="button" class="ts-btn active" id="btnPhoneDark" role="tab" aria-selected="true">Modo Oscuro</button>
+            <button type="button" class="ts-btn" id="btnPhoneLight" role="tab" aria-selected="false">Modo Claro</button>
           </div>
 
           <div class="phones-cluster">
-            <div class="phone-device is-front" id="phoneDark" title="Tocá para ampliar o alternar tema">
+            <div class="phone-device is-front" id="phoneDark" title="Tocá para ampliar o alternar modo">
               <div class="phone-screen">
-                <img src="assets/live-studio-android.jpg" alt="Live Studio Android en Cobalto Nocturno conectado por PC Wi-Fi" />
+                <img src="assets/live-studio-android.jpg" alt="Live Studio Android v1.9.0 en Modo Oscuro" />
               </div>
             </div>
             <div class="phone-device is-back" id="phoneLight" title="Tocá para traer al frente">
               <div class="phone-screen">
-                <img src="assets/live-studio-android-light.jpg" alt="Live Studio Android en Pergamino Vintage conectado por PC Wi-Fi" />
+                <img src="assets/live-studio-android-light.jpg" alt="Live Studio Android v1.9.0 en Modo Claro" />
               </div>
             </div>
           </div>
 
-          <span class="phone-hint">Tocá el teléfono de atrás para cambiar de tema · Tocá el principal para ampliar</span>
+          <span class="phone-hint">Tocá el teléfono de atrás para cambiar de modo · Tocá el principal para ampliar</span>
         </div>
 
         <!-- Android Info & Installer -->
         <div class="android-info reveal">
           <div>
             <span class="eyebrow crimson"><span class="dot"></span> LIVE STUDIO ANDROID · CONTROL &amp; STANDALONE</span>
-            <h2 style="margin-top:14px;">Control total en tu mano.<br />Wi-Fi, USB-OTG u Offline.</h2>
+            <h2 style="margin-top:14px;">Control total en tu mano.<br />Wi-Fi, USB-C OTG u Offline.</h2>
           </div>
 
           <p class="lead">
-            Manejá tu GP-200 desde el escenario o el ensayo con la misma fidelidad visual que en PC: skins 3D, perillas con el color exacto de cada efecto, dock flotante de 5 vistas y actualizaciones OTA integradas.
+            Manejá tu GP-200 desde el escenario o el ensayo con la misma estética Liquid Glass que en PC: skins 3D, perillas Hardware/Clásico, <strong>Global EQ Pro-Q horizontal a pantalla completa</strong>, NAM/IR, Footswitches, Drum Live 1/16 y OTA integrada.
           </p>
 
           <!-- Android APK Download Card -->
@@ -1268,7 +1388,7 @@
                   <p>App oficial · Android 8.0 o superior</p>
                 </div>
               </div>
-              <span class="ver-pill cr">v1.8.1 · 0.8 MB</span>
+              <span class="ver-pill cr">v1.9.0 · 0.3 MB</span>
             </div>
 
             <div class="ic-specs">
@@ -1309,11 +1429,58 @@
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/></svg>
               </div>
               <div>
-                <strong>Modo sin conexión y actualizaciones simples</strong>
-                <span>Llevá tus presets y capturas guardadas para editar donde sea, y mantené la app siempre al día con un toque.</span>
+                <strong>Global EQ Pro-Q horizontal, Modo Offline y OTA</strong>
+                <span>Tocá la gráfica de Global EQ para rotar a pantalla completa horizontal arrastrando bandas con el dedo, editá presets sin conexión y actualizá en un toque.</span>
               </div>
             </div>
           </div>
+        </div>
+      </div>
+
+      <!-- ANDROID FULLSCREEN PRO-Q & FEATURE GALLERY -->
+      <div class="mob-gallery-wrap reveal">
+        <div class="section-header" style="margin-bottom:10px;">
+          <div>
+            <span class="eyebrow crimson"><span class="dot"></span> NUEVO EN v1.9.0 · GALERÍA MÓVIL</span>
+            <h3 style="font-size:clamp(20px,2.8vw,28px);margin-top:8px;">Global EQ Pro-Q Horizontal + Todas las vistas móviles</h3>
+          </div>
+          <p style="font-size:13.5px;">Tocá cualquier captura para verla en tamaño completo.</p>
+        </div>
+
+        <div class="mob-eq-feature">
+          <button type="button" class="mob-eq-card" data-lightbox="assets/android-eq-landscape-dark.jpg" data-caption="Live Studio Android — Global EQ Pro-Q Horizontal Pantalla Completa (Modo Oscuro)">
+            <img src="assets/android-eq-landscape-dark.jpg" alt="Global EQ Pro-Q Horizontal Modo Oscuro Android" loading="lazy" />
+          </button>
+          <button type="button" class="mob-eq-card" data-lightbox="assets/android-eq-landscape-light.jpg" data-caption="Live Studio Android — Global EQ Pro-Q Horizontal Pantalla Completa (Modo Claro)">
+            <img src="assets/android-eq-landscape-light.jpg" alt="Global EQ Pro-Q Horizontal Modo Claro Android" loading="lazy" />
+          </button>
+        </div>
+
+        <div class="mob-mini-strip">
+          <button type="button" class="mob-mini-card" data-lightbox="assets/android-amp-dark.jpg" data-caption="Android — Panel 3D de Amplificador y perillas Hardware">
+            <img src="assets/android-amp-dark.jpg" alt="Android Amp 3D" loading="lazy" />
+            <span>Panel Amp 3D</span>
+          </button>
+          <button type="button" class="mob-mini-card" data-lightbox="assets/android-nam-dark.jpg" data-caption="Android — 32 Slots de Amplis y Pedales NAM A2 Lite">
+            <img src="assets/android-nam-dark.jpg" alt="Android NAM Slots" loading="lazy" />
+            <span>Mis Amps NAM</span>
+          </button>
+          <button type="button" class="mob-mini-card" data-lightbox="assets/android-ir-dark.jpg" data-caption="Android — 20 Cabinas User IR (.wav) con reconocimiento de skin">
+            <img src="assets/android-ir-dark.jpg" alt="Android User IR" loading="lazy" />
+            <span>Cabinas IR</span>
+          </button>
+          <button type="button" class="mob-mini-card" data-lightbox="assets/android-tone3000-light.jpg" data-caption="Android — Buscador TONE3000 integrado (Modo Claro)">
+            <img src="assets/android-tone3000-light.jpg" alt="Android TONE3000" loading="lazy" />
+            <span>TONE3000</span>
+          </button>
+          <button type="button" class="mob-mini-card" data-lightbox="assets/android-fs-dark.jpg" data-caption="Android — Editor de Footswitches FS 1–FS 8 (Patch, Stomp, User, Scenes)">
+            <img src="assets/android-fs-dark.jpg" alt="Android Footswitches" loading="lazy" />
+            <span>Footswitches</span>
+          </button>
+          <button type="button" class="mob-mini-card" data-lightbox="assets/android-drum-dark.jpg" data-caption="Android — Caja de Ritmos y Drum Live 1/16 con guardado Flash">
+            <img src="assets/android-drum-dark.jpg" alt="Android Drum Live 1/16" loading="lazy" />
+            <span>Drum Live 1/16</span>
+          </button>
         </div>
       </div>
     </section>
@@ -1496,11 +1663,11 @@
       const isVintage = mode === "vintage";
       const src = isVintage ? "assets/live-studio-pc-vintage.jpg" : "assets/live-studio-pc.jpg";
       const title = isVintage
-        ? "Live Studio PC — 01-A LD TS MATCH DC30 · Pergamino Vintage"
-        : "Live Studio PC — 01-A LD TS MATCH DC30 · Cobalto Nocturno";
+        ? "Live Studio v1.9.0 PC — 01-A Boutique Clean · Modo Claro"
+        : "Live Studio v1.9.0 PC — 01-A Boutique Clean · Modo Oscuro";
       const cap = isVintage
-        ? "Live Studio PC — Tema insignia Pergamino Vintage con skins 3D, cable trenzado y perillas doradas"
-        : "Live Studio PC — Tema insignia Cobalto Nocturno con skins 3D y perillas al color de cada skin";
+        ? "Live Studio v1.9.0 PC — Editor Liquid Glass Modo Claro con skins 3D, cables suaves y perillas Hardware"
+        : "Live Studio v1.9.0 PC — Editor Liquid Glass Modo Oscuro con skins 3D, cables suaves y perillas Hardware";
       pcStage.classList.toggle("vintage-active", isVintage);
       btnPcDark.classList.toggle("active", !isVintage);
       btnPcVintage.classList.toggle("active", isVintage);
@@ -1543,14 +1710,14 @@
     btnPhoneLight.addEventListener("click", () => setAndroidTheme("light"));
     phoneDark.addEventListener("click", () => {
       if (androidTheme === "dark") {
-        openLightbox("assets/live-studio-android.jpg", "Live Studio Android — Cobalto Nocturno conectado por PC Wi-Fi");
+        openLightbox("assets/live-studio-android.jpg", "Live Studio Android v1.9.0 — Modo Oscuro");
       } else {
         setAndroidTheme("dark");
       }
     });
     phoneLight.addEventListener("click", () => {
       if (androidTheme === "light") {
-        openLightbox("assets/live-studio-android-light.jpg", "Live Studio Android — Pergamino Vintage conectado por PC Wi-Fi");
+        openLightbox("assets/live-studio-android-light.jpg", "Live Studio Android v1.9.0 — Modo Claro");
       } else {
         setAndroidTheme("light");
       }
