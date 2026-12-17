@@ -1162,7 +1162,7 @@
       </div>
 
       <div class="hero-meta-strip">
-        <span>v1.9.0 · Enchufás por USB y listo</span>
+        <span>v2.0.0 · Enchufás por USB y listo</span>
         <span>Sin drivers extra</span>
         <span>Liquid Glass · Oscuro y Claro</span>
         <span>Global EQ Pro-Q · ES / EN / PT</span>
@@ -1180,13 +1180,13 @@
         <div class="pc-window">
           <div class="pc-window-bar">
             <div class="win-dots" aria-hidden="true"><i></i><i></i><i></i></div>
-            <span class="win-title" id="pcWinTitle">Live Studio v1.9.0 PC — 01-A Boutique Clean · Modo Oscuro</span>
-            <button type="button" class="zoom-btn" id="pcZoomBtn" data-lightbox="assets/live-studio-pc.jpg" data-caption="Live Studio v1.9.0 PC — Editor Liquid Glass Modo Oscuro con skins 3D, cables de estudio y perillas Hardware">
+            <span class="win-title" id="pcWinTitle">Live Studio v2.0.0 PC — 01-A Boutique Clean · Modo Oscuro</span>
+            <button type="button" class="zoom-btn" id="pcZoomBtn" data-lightbox="assets/live-studio-pc.jpg" data-caption="Live Studio v2.0.0 PC — Editor Liquid Glass Modo Oscuro con skins 3D, cables de estudio y perillas Hardware">
               ⤢ Ampliar
             </button>
           </div>
-          <button type="button" class="pc-shot-btn" id="pcShotBtn" data-lightbox="assets/live-studio-pc.jpg" data-caption="Live Studio v1.9.0 PC — Editor Liquid Glass Modo Oscuro con skins 3D, cables de estudio y perillas Hardware" aria-label="Ampliar captura de Live Studio PC">
-            <img id="pcShotImg" src="assets/live-studio-pc.jpg" alt="Live Studio v1.9.0 PC en Modo Oscuro editando 01-A Boutique Clean" />
+          <button type="button" class="pc-shot-btn" id="pcShotBtn" data-lightbox="assets/live-studio-pc.jpg" data-caption="Live Studio v2.0.0 PC — Editor Liquid Glass Modo Oscuro con skins 3D, cables de estudio y perillas Hardware" aria-label="Ampliar captura de Live Studio PC">
+            <img id="pcShotImg" src="assets/live-studio-pc.jpg" alt="Live Studio v2.0.0 PC en Modo Oscuro editando 01-A Boutique Clean" />
           </button>
         </div>
 
@@ -1225,7 +1225,7 @@
                 <p>Instalador directo listo para usar</p>
               </div>
             </div>
-            <span class="ver-pill em">v1.9.0 · WINDOWS</span>
+            <span class="ver-pill em">v2.0.0 · WINDOWS</span>
           </div>
 
           <div class="ic-specs">
@@ -1354,12 +1354,12 @@
           <div class="phones-cluster">
             <div class="phone-device is-front" id="phoneDark" title="Tocá para ampliar o alternar modo">
               <div class="phone-screen">
-                <img src="assets/live-studio-android.jpg" alt="Live Studio Android v1.9.0 en Modo Oscuro" />
+                <img src="assets/live-studio-android.jpg" alt="Live Studio Android v2.0.0 en Modo Oscuro" />
               </div>
             </div>
             <div class="phone-device is-back" id="phoneLight" title="Tocá para traer al frente">
               <div class="phone-screen">
-                <img src="assets/live-studio-android-light.jpg" alt="Live Studio Android v1.9.0 en Modo Claro" />
+                <img src="assets/live-studio-android-light.jpg" alt="Live Studio Android v2.0.0 en Modo Claro" />
               </div>
             </div>
           </div>
@@ -1390,7 +1390,7 @@
                   <p>App oficial · Android 8.0 o superior</p>
                 </div>
               </div>
-              <span class="ver-pill cr">v1.9.0 · 0.3 MB</span>
+              <span class="ver-pill cr">v2.0.0 · 0.5 MB</span>
             </div>
 
             <div class="ic-specs">
@@ -1443,7 +1443,7 @@
       <div class="mob-gallery-wrap reveal">
         <div class="section-header" style="margin-bottom:10px;">
           <div>
-            <span class="eyebrow crimson"><span class="dot"></span> NUEVO EN v1.9.0 · GALERÍA MÓVIL</span>
+            <span class="eyebrow crimson"><span class="dot"></span> NUEVO EN v2.0.0 · GALERÍA MÓVIL</span>
             <h3 style="font-size:clamp(20px,2.8vw,28px);margin-top:8px;">Global EQ Pro-Q Horizontal + Todas las vistas móviles</h3>
           </div>
           <p style="font-size:13.5px;">Tocá cualquier captura para verla en tamaño completo.</p>
@@ -1685,11 +1685,11 @@
       const isVintage = mode === "vintage";
       const src = isVintage ? "assets/live-studio-pc-vintage.jpg" : "assets/live-studio-pc.jpg";
       const title = isVintage
-        ? "Live Studio v1.9.0 PC — 01-A Boutique Clean · Modo Claro"
-        : "Live Studio v1.9.0 PC — 01-A Boutique Clean · Modo Oscuro";
+        ? "Live Studio v2.0.0 PC — 01-A Boutique Clean · Modo Claro"
+        : "Live Studio v2.0.0 PC — 01-A Boutique Clean · Modo Oscuro";
       const cap = isVintage
-        ? "Live Studio v1.9.0 PC — Editor Liquid Glass Modo Claro con skins 3D, cables suaves y perillas Hardware"
-        : "Live Studio v1.9.0 PC — Editor Liquid Glass Modo Oscuro con skins 3D, cables suaves y perillas Hardware";
+        ? "Live Studio v2.0.0 PC — Editor Liquid Glass Modo Claro con skins 3D, cables suaves y perillas Hardware"
+        : "Live Studio v2.0.0 PC — Editor Liquid Glass Modo Oscuro con skins 3D, cables suaves y perillas Hardware";
       pcStage.classList.toggle("vintage-active", isVintage);
       btnPcDark.classList.toggle("active", !isVintage);
       btnPcVintage.classList.toggle("active", isVintage);
@@ -1732,14 +1732,14 @@
     btnPhoneLight.addEventListener("click", () => setAndroidTheme("light"));
     phoneDark.addEventListener("click", () => {
       if (androidTheme === "dark") {
-        openLightbox("assets/live-studio-android.jpg", "Live Studio Android v1.9.0 — Modo Oscuro");
+        openLightbox("assets/live-studio-android.jpg", "Live Studio Android v2.0.0 — Modo Oscuro");
       } else {
         setAndroidTheme("dark");
       }
     });
     phoneLight.addEventListener("click", () => {
       if (androidTheme === "light") {
-        openLightbox("assets/live-studio-android-light.jpg", "Live Studio Android v1.9.0 — Modo Claro");
+        openLightbox("assets/live-studio-android-light.jpg", "Live Studio Android v2.0.0 — Modo Claro");
       } else {
         setAndroidTheme("light");
       }
