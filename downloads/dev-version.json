@@ -1,7 +1,7 @@
 {
   "channel": "dev",
   "version": "1.9.0",
-  "versionCode": 82,
-  "sha256": "8ae9413ce36e32a427049e8c5f27f76f249a20371587f8497aa4662710f22f00",
+  "versionCode": 83,
+  "sha256": "a4d0d594cca145d3ebd7fa5a6046c6b003f5f9a20f9e11a0843e7973024c2b8e",
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk"
 }
