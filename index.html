@@ -514,7 +514,7 @@
     /* PC Installers Deck */
     .install-deck {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 20px;
       margin-bottom: 52px;
       text-align: left;
@@ -1239,6 +1239,40 @@
               ⬇ Descargar para Windows
             </a>
           </div>
+        </article>
+
+        <!-- macOS Installer -->
+        <article class="install-card" id="card-macos">
+          <div class="ic-head">
+            <div class="ic-os">
+              <div class="os-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.96 1.08.08 2.16-.54 2.83-1.34z"/></svg>
+              </div>
+              <div>
+                <h3>macOS</h3>
+                <p>App nativa (.dmg) arrastrar a Aplicaciones</p>
+              </div>
+            </div>
+            <span class="ver-pill">v2.0.0 · BETA</span>
+          </div>
+
+          <div class="ic-specs">
+            <span class="spec-chip">CoreMIDI nativo</span>
+            <span class="spec-chip">Sin drivers extra</span>
+            <span class="spec-chip">Apple Silicon · Intel</span>
+          </div>
+
+          <div class="ic-actions" style="display:flex;flex-wrap:wrap;gap:8px;">
+            <a class="btn" href="https://github.com/copperchain-labs/Live-Studio/releases/latest/download/Live-Studio-macOS-AppleSilicon.dmg" download>
+              ⬇ Apple Silicon (M1–M4)
+            </a>
+            <a class="btn" href="https://github.com/copperchain-labs/Live-Studio/releases/latest/download/Live-Studio-macOS-Intel.dmg" download>
+              ⬇ Intel
+            </a>
+          </div>
+          <p style="margin:10px 0 0;font-size:11.5px;opacity:.75;line-height:1.4;">
+            Primer inicio: <em>Ajustes → Privacidad y seguridad → Abrir igualmente</em> (o <code>xattr -cr "/Applications/Live Studio.app"</code>).
+          </p>
         </article>
 
         <!-- Linux Installer -->
