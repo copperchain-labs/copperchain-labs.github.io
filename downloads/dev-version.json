@@ -1,11 +1,11 @@
 {
   "channel": "dev",
   "version": "2.0.0",
-  "versionCode": 95,
-  "sha256": "e140a7293d8f7602cd5b7ab77801f1f3f44da5a3aae6079b718f4a1131958f4a",
+  "versionCode": 96,
+  "sha256": "82cc4e239dbbdbfeeecb3af5e731385f0405f382cc1e3df653ac4f7062adc9da",
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk",
-  "build": 95,
-  "size": 549974,
-  "releasedAt": "2026-12-23T06:32:31Z",
-  "notes": "Cadena horizontal rediseñada en Android (cable metálico alineado, desvanecimiento lateral, tarjeta de foco y mini-mapa interactivo de los 11 bloques) + GP Forge v21 (93 modelos y 12 reverbs BigSky)."
+  "build": 96,
+  "size": 575378,
+  "releasedAt": "2026-12-23T06:44:27Z",
+  "notes": "Flasheador nativo de Firmware GP-200 por USB-C OTG en Android (Goaltoday con preservación de 32 NAMs, Stock oficial V1.8.2 y cualquier .bin local como GP Forge v21) con verificación FRMW, batería >= 25%, WakeLock y servicio en primer plano."
 }
