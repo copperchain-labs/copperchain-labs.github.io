@@ -1,11 +1,11 @@
 {
   "channel": "dev",
   "version": "2.0.0",
-  "versionCode": 111,
-  "sha256": "2bbec657f1a2b0cd7225229cc03e91fe28f0ea8a1d09741fff27b47f84044bbf",
+  "versionCode": 112,
+  "sha256": "a7bd3cb11bb76e9fd698803ba70e992d67e42f96cd1568c594adafa57af6f936",
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk",
-  "build": 111,
-  "size": 1076590,
-  "releasedAt": "2026-12-23T23:19:09Z",
-  "notes": "Botón único 1-clic «Actualizar GP-200»: ahora pasa la pedalera a Modo Update automáticamente usando envío directo por Android MidiManager (con reintento automático vía USB Bulk en Android y reintento MIDI en PC) sin necesidad de tocar ningún paso manual previo."
+  "build": 112,
+  "size": 1076705,
+  "releasedAt": "2026-12-23T23:28:40Z",
+  "notes": "Fix crítico del botón «Actualizar GP-200» en Android: corregido el ReferenceError de mConfirm (que impedía abrir el modal de confirmación e iniciar el salto automático a Modo Update y el flasheo) y la colisión de reqId en fwFlasherCall. Verificado de punta a punta con clic real."
 }
