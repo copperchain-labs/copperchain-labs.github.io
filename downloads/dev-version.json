@@ -1,11 +1,11 @@
 {
   "channel": "dev",
   "version": "2.0.0",
-  "versionCode": 107,
-  "sha256": "c0e0c60a2905c3c403e8bd28cb2e3bfc2062dd51a3dbe2d5f27d1a547fe116d5",
+  "versionCode": 108,
+  "sha256": "ab75a6916a667684d3fa73836c189efe6b9b1d33bfd74d8d6f0470a5f4577a0a",
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk",
-  "build": 107,
-  "size": 1067847,
-  "releasedAt": "2026-12-23T22:19:00Z",
-  "notes": "Centro Unificado de Respaldos en la Nube (PC y Android): barra real de almacenamiento de Google Drive (espacio usado por Live Studio vs libre restante), barra de progreso en vivo al subir/descargar, historial automático de hasta 5 copias con rotación, restauración o borrado individual, opción para liberar espacio local al terminar y secciones colapsables para Slots y Respaldos Locales."
+  "build": 108,
+  "size": 1070327,
+  "releasedAt": "2026-12-23T22:29:22Z",
+  "notes": "Etiquetas de Mod en todos los backups (PC y Android): cada respaldo local (.zip/carpeta) y cada copia en Google Drive ahora incluye el código y badge coloreado de su firmware de origen — GT (Goaltoday, verde), GPF (GP-Forge, morado), GPS (GP-Snap, celeste), STK (Valeton Stock, rojo) y MOD (Personalizado, blanco) — en nombres de archivo, manifiestos e historial, con autodetección para backups previos."
 }
