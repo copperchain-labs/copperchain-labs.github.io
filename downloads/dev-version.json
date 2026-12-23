@@ -1,11 +1,11 @@
 {
   "channel": "dev",
   "version": "2.0.0",
-  "versionCode": 104,
-  "sha256": "ff73a5983e545ba463c3570fcfada465bddd6c9b281091baf8f9c233fe35c1f3",
+  "versionCode": 105,
+  "sha256": "9067bcbe3dfe01184d9920f8e317ddccf51d97dab73f3de419a59b54ce036e95",
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk",
-  "build": 104,
-  "size": 1062070,
-  "releasedAt": "2026-12-23T16:43:00Z",
-  "notes": "Google Drive en 1 clic reutilizando el proyecto compartido Live Stage (live-stage-e29de): selector nativo flotante de cuenta Google en Android (play-services-auth + renovación silenciosa de tokens) y login directo en PC con Firebase Auth (scope drive.file) sin pegar Client IDs."
+  "build": 105,
+  "size": 1062112,
+  "releasedAt": "2026-12-23T17:13:15Z",
+  "notes": "Fix login nativo de Google Drive en Android: parsea correctamente la respuesta JSON en __onGDriveAuth y cambia launchMode a singleTop (igual que Live Stage) para que Google Sign-In complete el callback sin errores."
 }
