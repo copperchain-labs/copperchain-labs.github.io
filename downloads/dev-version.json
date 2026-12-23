@@ -1,11 +1,11 @@
 {
   "channel": "dev",
   "version": "2.0.0",
-  "versionCode": 101,
-  "sha256": "06c3918116a575b7063532b90935a8dc5e6ea6cad79d5a5efaa73bdf2b1f6600",
+  "versionCode": 102,
+  "sha256": "3c3ec465932229c42655640886c4921b19e9514776a287d4b295f81545469123",
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk",
-  "build": 101,
-  "size": 584390,
-  "releasedAt": "2026-12-23T15:46:30Z",
-  "notes": "Conformidad total con Goaltoday Public Protocol 1.2.6 (PC y Android): Scene Footswitches SFU1 nativos por USB-C OTG en Android, protección blindada de CHAIN/BLEND (VOL slots 13-14) y filtro de 13 controles en Parametric EQ sobre VOL, preservación exacta de Branch Pan (0x504E0000), Auto CAB Match nativo (bit 17 + tag AC FF FF) y lectura de configuración del afinador (TLV 0x1010)."
+  "build": 102,
+  "size": 610850,
+  "releasedAt": "2026-12-23T16:22:10Z",
+  "notes": "Traducciones 100% completas a Inglés y Portugués en Android y PC (incluye flasheador OTG, Librería, Bóveda, toasts y diálogos nativos) + Bóveda por Slots (User IR 01-20 con verificación de checksum hardware, SnapTone 01-10 y NAM 01-32 con auto-guardado y vinculación manual) + Exportación, Importación y Restauración Completa del Rig (.zip live-studio-rig-v1) con Globales, Global EQ y Footswitches."
 }
