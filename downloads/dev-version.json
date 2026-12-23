@@ -1,11 +1,11 @@
 {
   "channel": "dev",
   "version": "2.0.0",
-  "versionCode": 98,
-  "sha256": "d660ec6f0771eec291e7053b9245877f3e5127a99ae4f30090583733f0e27b0a",
+  "versionCode": 99,
+  "sha256": "aaa2094b5bcd31951c1a8855873cf944d619d5cf9de64262eab58ca5e54fda63",
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk",
-  "build": 98,
-  "size": 581192,
-  "releasedAt": "2026-12-23T07:57:36Z",
-  "notes": "Sliders verticales de Graphic EQ con curva SVG en vivo y doble toque al centro; interfaz Android más amigable con dedos, botones auxiliares solo con ícono y modo Tablet Pro responsive; +42 correcciones de estabilidad en Android, USB-C OTG Flasher, Auto-Updater PC, macOS, Windows y Linux."
+  "build": 99,
+  "size": 582584,
+  "releasedAt": "2026-12-23T08:17:57Z",
+  "notes": "Rediseño integral táctil en Android y Tablet Pro: dock inferior expandible con íconos limpios, sub-pestañas de una fila con ícono en inactivas, barra lateral izquierda fija en tablets (sin solapar faders ni amplis), switches táctiles reales en toda la app, toasts abajo, sliders verticales de EQ y controles >=44px."
 }
