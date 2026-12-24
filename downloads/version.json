@@ -20,7 +20,7 @@
     },
     "windows": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-Windows-Setup.exe",
-      "sha256": "80ea57a036d4a5d4b6aa98ce251fbd5716431f50360ced4630a90d2d81531e6f",
+      "sha256": "211369795eba41cdd6924c56339a128878f665e918a119f69a4a72b3ee8e08ea",
       "size": 20252917
     },
     "macosArm64": {
