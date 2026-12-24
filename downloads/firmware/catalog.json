@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-24T12:03:55Z",
+  "updatedAt": "2026-12-24T22:11:56Z",
   "gpforge": {
-    "version": "v21",
-    "label": "GP Forge Custom Mod v21 (Neural-style + 32 NAMs)",
-    "filename": "GP200_GPForge_v21.bin",
-    "url": "https://copperchain-labs.github.io/downloads/firmware/GP200_GPForge_v21.bin",
+    "version": "v38",
+    "label": "GP Forge Custom Mod v38 (8 Escenas · 2° Efecto · Split C/D · NAM 3-Band EQ · 96 efectos)",
+    "filename": "GP200_GPForge_v38.bin",
+    "url": "https://copperchain-labs.github.io/downloads/firmware/GP200_GPForge_v38.bin",
     "size": 6519240,
-    "sha256": "b9793e36f41a59784354226d11313f5a6112ddf4420281196d126392639aad37",
+    "sha256": "37c5e3e4be9066e6ef86c791bff696906243d696020ef10d882f539e29ca8b52",
     "baseVersion": "V1.8.2"
   },
   "gpsnap": {
