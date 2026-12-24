@@ -1,14 +1,14 @@
 {
   "channel": "dev",
   "version": "2.0.0",
-  "versionCode": 122,
+  "versionCode": 123,
   "sha256": "e0f75e587b97f7a129dfb2cacc8ef39bf2df31a7911da2e3b625fa23e9ededff",
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk",
   "build": 120,
   "size": 1082685,
-  "releasedAt": "2026-12-24T12:48:04Z",
-  "notes": "Auto-scroll suave y proporcional a la presión contra los bordes al arrastrar bloques de la cadena fuera de pantalla en teléfono (desactivando scroll-snap durante el drag y protegiendo contra pointercancel táctil); vista Tablet mejorada manteniendo el rail lateral estilo PC con grillas de 2-3 columnas en Guardados, Bancos, Nube, Backups y NAM/IR, las 5 tarjetas de Firmware en fila en >=960px y diálogos centrados.",
-  "apkSha256": "455d5620507f3c5410b2bfa0aa1d8e0a76f4c527c0a0626658f74b0eec8ccab9",
-  "apkSize": 1093029,
-  "uiHash": "cce67c267b9e"
+  "releasedAt": "2026-12-24T12:54:55Z",
+  "notes": "Pulido integral de tamaños de botones y proporciones en Tablet (8\" portrait 768x1024, 10\" landscape 1024x768 y 11-12\" wide 1280x800): los 11 pedales entran completos de IN a OUT en 1024x768 junto con el ampli/perillas sin scrollear, las 5 tarjetas de Firmware quedan en 1 sola fila con badges prolijos arriba, botones proporcionados en Guardados y sub-tabs con icono + texto completo.",
+  "apkSha256": "6c7e6a09e64f73cb52e479bd1a3f09d08dc50318b4b444ea34d62fa8719a2e55",
+  "apkSize": 1094004,
+  "uiHash": "01fae0bfb7e4"
 }
