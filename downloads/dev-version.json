@@ -6,7 +6,7 @@
   "sha256": "0cbe04b77f2c87633de0c6ce391375a5c2661d601d5ae80338354ea7489a90da",
   "size": 1100867,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk",
-  "uiHash": "c6fee92813ae",
+  "uiHash": "a3c4a7f67fa7",
   "releasedAt": "2026-12-24T16:23:38Z",
   "notes": "Live Studio v2.1.0 (build 126): Interfaz limpia sin emojis y todas las ventanas emergentes, confirmaciones y entradas estilizadas con acabado Liquid Glass en PC y Android; Actualizador 1-clic (Goaltoday v0.8.2, GP Forge v21, GP-Snap v1.0.0, Stock V1.8.2) con entrada automática a Modo Update; carpeta unificada Guardados con detección de cambios GP-200, Etiquetas y Organizador contextual; Backups unificados y Google Drive 100% privado con paridad total PC ↔ Android; Android adaptado para Teléfono y Tablet con arrastre fluido de cadena, sliders EQ y TONE3000.",
   "windowsUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup-dev.exe",
