@@ -1,0 +1,21 @@
+{
+  "updatedAt": "2026-12-24T12:03:55Z",
+  "gpforge": {
+    "version": "v21",
+    "label": "GP Forge Custom Mod v21 (Neural-style + 32 NAMs)",
+    "filename": "GP200_GPForge_v21.bin",
+    "url": "https://copperchain-labs.github.io/downloads/firmware/GP200_GPForge_v21.bin",
+    "size": 6519240,
+    "sha256": "b9793e36f41a59784354226d11313f5a6112ddf4420281196d126392639aad37",
+    "baseVersion": "V1.8.2"
+  },
+  "gpsnap": {
+    "version": "1.0.0",
+    "label": "GP-Snap v1.0.0 (Groove Gurus · Escenas A-D + 4 CTRLs)",
+    "filename": "gp-snap-1.0.0-V182.bin",
+    "url": "https://copperchain-labs.github.io/downloads/firmware/gp-snap-1.0.0-V182.bin",
+    "size": 6610560,
+    "sha256": "22e874d4c90a6bc4824dfbc21dcbedd69f9e1f40fd6e710b437b2ae8c118a35d",
+    "baseVersion": "V1.8.2"
+  }
+}
