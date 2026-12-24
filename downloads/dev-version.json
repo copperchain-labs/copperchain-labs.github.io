@@ -1,13 +1,13 @@
 {
   "channel": "dev",
   "version": "2.1.0",
-  "versionCode": 128,
-  "build": 128,
-  "sha256": "da4ce59a2fd40f8ba343e911bad94c53a969cc408e914e6b7bbae4fed2d27bfd",
-  "size": 1111879,
+  "versionCode": 129,
+  "build": 129,
+  "sha256": "b6edd45af5b609a3b09208a2f843bda00c73ecca34709fac9b86b6e68305bdf6",
+  "size": 1116022,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk",
-  "uiHash": "e87733f99d59",
-  "releasedAt": "2026-12-24T20:24:36Z",
+  "uiHash": "cf7659001b6e",
+  "releasedAt": "2026-12-24T21:04:48Z",
   "notes": "Live Studio v2.1.0 (build 126): Interfaz limpia sin emojis y todas las ventanas emergentes, confirmaciones y entradas estilizadas con acabado Liquid Glass en PC y Android; Actualizador 1-clic (Goaltoday v0.8.2, GP Forge v21, GP-Snap v1.0.0, Stock V1.8.2) con entrada automática a Modo Update; carpeta unificada Guardados con detección de cambios GP-200, Etiquetas y Organizador contextual; Backups unificados y Google Drive 100% privado con paridad total PC ↔ Android; Android adaptado para Teléfono y Tablet con arrastre fluido de cadena, sliders EQ y TONE3000.",
   "windowsUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup-dev.exe",
   "desktop": {
@@ -21,18 +21,18 @@
     },
     "windows": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-Windows-Setup.exe",
-      "sha256": "4826a14d833964bbef50dcfc27dd00fb3b47e1dfd02c7901084f6e9cd23989f3",
-      "size": 20339535
+      "sha256": "28d5192c79e6ee9b3c0d23f7b0a4662c9eecf144d796b397eb45ae4c8c1bbad1",
+      "size": 20347159
     },
     "macosArm64": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-macOS-AppleSilicon.dmg",
-      "sha256": "2a604f5f16cd564d75f43bb203ed57945cf052f5f5d284d09fe8949ff7ad9968",
-      "size": 16364539
+      "sha256": "add47617e03b65feb7f8ee06fcf1bd9146a7369b5ce525fc3b74d9791c8d68fa",
+      "size": 16363236
     },
     "macosX64": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-macOS-Intel.dmg",
-      "sha256": "c32fd1d10331cbadf952ec03d47d4c7409390d526b0e95fafb4a82521e03c8cd",
-      "size": 17049646
+      "sha256": "1f9410e2956c9f1640c60e55d3fea3e3c86a2e5d89496e7aa8ba6ca595153a43",
+      "size": 17058308
     }
   }
 }
