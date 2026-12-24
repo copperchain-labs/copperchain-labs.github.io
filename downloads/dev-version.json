@@ -1,12 +1,12 @@
 {
   "channel": "dev",
-  "version": "2.0.0",
-  "versionCode": 124,
-  "build": 124,
-  "sha256": "1f8c6ea6a2dad89d2e32c7bf75cc7c18a407582249ae765fd7195c5fc63af125",
-  "size": 1098757,
+  "version": "2.1.0",
+  "versionCode": 125,
+  "build": 125,
+  "sha256": "8d64c6ab949a3fba786afe13a211371b84f155ccc05782408e93d9b1983e3a8b",
+  "size": 1098759,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk",
-  "uiHash": "441a5cf27346",
-  "releasedAt": "2026-12-24T13:17:27Z",
-  "notes": "Arrastre fluido de cadena sin saltos al inicio (reemplazo atómico + física con inercia); TONE3000 en Android con Trending público sin cuenta + conexión por API Token + búsqueda web directa; paridad 100% PC ↔ Android en Backups (Google Drive privado + .zip local) incluyendo NAMs asignados a slots (.nam/.bin), User IRs por slot, bibliotecas offline del teléfono y presets guardados con etiquetas."
+  "uiHash": "372d032ad684",
+  "releasedAt": "2026-12-24T13:57:02Z",
+  "notes": "Live Studio v2.1.0: Actualizador 1-clic (Goaltoday v0.8.2, GP Forge v21, GP-Snap v1.0.0, Stock V1.8.2) con entrada automática a Modo Update en PC y Android OTG; carpeta unificada Guardados con detección de cambios GP-200, Etiquetas y Organizador contextual; Backups unificados y Google Drive 100% privado con paridad total PC ↔ Android (presets, escenas, NAMs, IRs, SnapTones, globales y etiquetas); Android rediseñado para Teléfono y Tablet con arrastre fluido de cadena sin saltos, sliders verticales en EQ y TONE3000 reparado."
 }
