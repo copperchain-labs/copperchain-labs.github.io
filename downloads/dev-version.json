@@ -1,12 +1,12 @@
 {
   "channel": "dev",
   "version": "2.0.0",
-  "versionCode": 123,
-  "build": 123,
-  "sha256": "6c7e6a09e64f73cb52e479bd1a3f09d08dc50318b4b444ea34d62fa8719a2e55",
-  "size": 1094004,
+  "versionCode": 124,
+  "build": 124,
+  "sha256": "1f8c6ea6a2dad89d2e32c7bf75cc7c18a407582249ae765fd7195c5fc63af125",
+  "size": 1098757,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk",
-  "uiHash": "01fae0bfb7e4",
-  "releasedAt": "2026-12-24T12:58:30Z",
-  "notes": "Pulido integral de tamaños de botones y proporciones en Tablet (8\" portrait 768x1024, 10\" landscape 1024x768 y 11-12\" wide 1280x800): los 11 pedales entran completos de IN a OUT en 1024x768 junto con el ampli/perillas sin scrollear, las 5 tarjetas de Firmware quedan en 1 sola fila con badges prolijos arriba, botones proporcionados en Guardados y sub-tabs con icono + texto completo."
+  "uiHash": "441a5cf27346",
+  "releasedAt": "2026-12-24T13:17:27Z",
+  "notes": "Arrastre fluido de cadena sin saltos al inicio (reemplazo atómico + física con inercia); TONE3000 en Android con Trending público sin cuenta + conexión por API Token + búsqueda web directa; paridad 100% PC ↔ Android en Backups (Google Drive privado + .zip local) incluyendo NAMs asignados a slots (.nam/.bin), User IRs por slot, bibliotecas offline del teléfono y presets guardados con etiquetas."
 }
