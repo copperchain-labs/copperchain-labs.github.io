@@ -1,11 +1,11 @@
 {
   "version": "2.1.0",
-  "versionCode": 125,
-  "build": 125,
-  "sha256": "8d64c6ab949a3fba786afe13a211371b84f155ccc05782408e93d9b1983e3a8b",
-  "size": 1098759,
+  "versionCode": 126,
+  "build": 126,
+  "sha256": "0cbe04b77f2c87633de0c6ce391375a5c2661d601d5ae80338354ea7489a90da",
+  "size": 1100867,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android.apk",
-  "uiHash": "372d032ad684",
-  "releasedAt": "2026-12-24T13:57:02Z",
-  "notes": "Live Studio v2.1.0: Actualizador 1-clic (Goaltoday v0.8.2, GP Forge v21, GP-Snap v1.0.0, Stock V1.8.2) con entrada automática a Modo Update en PC y Android OTG; carpeta unificada Guardados con detección de cambios GP-200, Etiquetas y Organizador contextual; Backups unificados y Google Drive 100% privado con paridad total PC ↔ Android (presets, escenas, NAMs, IRs, SnapTones, globales y etiquetas); Android rediseñado para Teléfono y Tablet con arrastre fluido de cadena sin saltos, sliders verticales en EQ y TONE3000 reparado."
+  "uiHash": "f62900e60557",
+  "releasedAt": "2026-12-24T14:08:49Z",
+  "notes": "Live Studio v2.1.0 (build 126): Interfaz limpia sin emojis y todas las ventanas emergentes, confirmaciones y entradas estilizadas con acabado Liquid Glass en PC y Android; Actualizador 1-clic (Goaltoday v0.8.2, GP Forge v21, GP-Snap v1.0.0, Stock V1.8.2) con entrada automática a Modo Update; carpeta unificada Guardados con detección de cambios GP-200, Etiquetas y Organizador contextual; Backups unificados y Google Drive 100% privado con paridad total PC ↔ Android; Android adaptado para Teléfono y Tablet con arrastre fluido de cadena, sliders EQ y TONE3000."
 }
