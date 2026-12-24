@@ -1,11 +1,11 @@
 {
   "channel": "dev",
   "version": "2.0.0",
-  "versionCode": 116,
-  "sha256": "6c98ca1a6de38de13d026c5baa0d7f5180efe12872c2d4acc3c0f6fba6763b5b",
+  "versionCode": 117,
+  "sha256": "373e62222feffd82b2d06c4d609c797176901292a02a1b37c92f48a9c7120f78",
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk",
-  "build": 116,
-  "size": 1078205,
-  "releasedAt": "2026-12-24T00:12:12Z",
-  "notes": "Chequeo punta a punta + reordenamiento visual de PC y Android: en PC se movió Google Drive, Rig Completo y Bóveda por Slots a la pestaña Respaldos (dejando Librería limpia), se compactó el banner Offline eliminando el botón de guardado duplicado, se corrigió el cartel residual de 100% en Firmware desconectado, se alinearon los 4 modos de Footswitch en una sola fila en Global, y se pulieron los toasts oscuros con mensajes USB humanos en PC y Android."
+  "build": 117,
+  "size": 1078580,
+  "releasedAt": "2026-12-24T00:39:50Z",
+  "notes": "Rediseño limpio de UI en PC + pantalla dedicada Respaldos y Nube en la barra lateral (acciones unificadas sin duplicados, Google Drive + Bóveda por Slots a la izquierda e Historial Local compacto a la derecha), Librería simplificada con Mi GP-200 Guardada en pestaña interna, eliminación de botones duplicados en topbar y NAM, y traducciones EN/PT actualizadas."
 }
