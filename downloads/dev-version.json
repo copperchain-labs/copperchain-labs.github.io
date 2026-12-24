@@ -2,13 +2,11 @@
   "channel": "dev",
   "version": "2.0.0",
   "versionCode": 123,
-  "sha256": "e0f75e587b97f7a129dfb2cacc8ef39bf2df31a7911da2e3b625fa23e9ededff",
+  "build": 123,
+  "sha256": "6c7e6a09e64f73cb52e479bd1a3f09d08dc50318b4b444ea34d62fa8719a2e55",
+  "size": 1094004,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk",
-  "build": 120,
-  "size": 1082685,
-  "releasedAt": "2026-12-24T12:54:55Z",
-  "notes": "Pulido integral de tamaños de botones y proporciones en Tablet (8\" portrait 768x1024, 10\" landscape 1024x768 y 11-12\" wide 1280x800): los 11 pedales entran completos de IN a OUT en 1024x768 junto con el ampli/perillas sin scrollear, las 5 tarjetas de Firmware quedan en 1 sola fila con badges prolijos arriba, botones proporcionados en Guardados y sub-tabs con icono + texto completo.",
-  "apkSha256": "6c7e6a09e64f73cb52e479bd1a3f09d08dc50318b4b444ea34d62fa8719a2e55",
-  "apkSize": 1094004,
-  "uiHash": "01fae0bfb7e4"
+  "uiHash": "01fae0bfb7e4",
+  "releasedAt": "2026-12-24T12:58:30Z",
+  "notes": "Pulido integral de tamaños de botones y proporciones en Tablet (8\" portrait 768x1024, 10\" landscape 1024x768 y 11-12\" wide 1280x800): los 11 pedales entran completos de IN a OUT en 1024x768 junto con el ampli/perillas sin scrollear, las 5 tarjetas de Firmware quedan en 1 sola fila con badges prolijos arriba, botones proporcionados en Guardados y sub-tabs con icono + texto completo."
 }
