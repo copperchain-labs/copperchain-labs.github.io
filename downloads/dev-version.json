@@ -1,11 +1,11 @@
 {
   "channel": "dev",
   "version": "2.0.0",
-  "versionCode": 119,
-  "sha256": "2cda997262016d2958ab658733a53eb5f5feaeb6bf4e2f0f1d994a95c57c9de6",
+  "versionCode": 120,
+  "sha256": "e0f75e587b97f7a129dfb2cacc8ef39bf2df31a7911da2e3b625fa23e9ededff",
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk",
-  "build": 119,
-  "size": 1082491,
-  "releasedAt": "2026-12-24T11:27:02Z",
-  "notes": "Revisión completa de carga de IRs y NAM + Biblioteca Offline en Android y PC: parser WAV endurecido (soporta RIFF declared=0, chunks metadata al final, 24-en-32, Float64 y PCM 8-bit), reintento y verificación por checksum en subidas IR/NAM por USB-OTG, auto-guardado en biblioteca offline al subir o convertir, botones '+ Offline' multi-archivo en Amps/Cabs/PC, botón '⬇ Offline' + filtro Cabinas IR en TONE3000, autodetección de .clo y NAM A1 con destilación automática a A2 Lite, y borrado de archivos offline."
+  "build": 120,
+  "size": 1082685,
+  "releasedAt": "2026-12-24T11:52:30Z",
+  "notes": "Librería PC unificada y pulida: carpeta única Guardados (Offline + Nube + GP-200) con filtros por tipo y etiquetas, detección real de cambios por hash de parámetros contra la GP-200 conectada (solo muestra 'Subir a GP-200' si es nuevo o tiene cambios, de lo contrario marca '✓ En GP-200'), sistema de Etiquetas a color por preset y por slot, ventana emergente de Organizador con clic derecho (Origen ↔ Destino, Intercambiar/Copiar/Mover con o sin Escenas), y arreglo completo del modal de Personalización."
 }
