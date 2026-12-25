@@ -1,22 +1,22 @@
 {
   "version": "2.1.0",
-  "versionCode": 130,
-  "build": 130,
-  "sha256": "6c26f0211d000667ac4ec655eaafb2fee77bec3ef73045380d927f6a55a1c7f2",
-  "size": 1121352,
+  "versionCode": 131,
+  "build": 131,
+  "sha256": "71558546db09e0805cc4d8fd670b53676759442c6c6fafde73561646b7ec7efd",
+  "size": 1121757,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android.apk",
-  "uiHash": "56f14f26b6b3",
-  "releasedAt": "2026-12-24T22:39:29Z",
-  "notes": "Live Studio v2.1.0 (build 130): Soporte completo para GP Forge v38 — 96 modelos activos (incluyendo 3 amplis nuevos GP CORY CLEAN / SNOB / FUNK + 13 efectos actualizados), EQ de 3 bandas integrado en bloque NAM (Bass/Mid/Treble con NAMEQM), 8 Escenas A-H con footswitches Scene E-H, 2° Efecto en la misma ranura con modo Ampli alternante por escena, 2° Split paralelo C/D y firmware GP200_GPForge_v38.bin listo para instalar en 1 clic desde PC y Android; aislamiento completo del Modo Demo respecto a backups y Google Drive.",
+  "uiHash": "2aff2fbc3c61",
+  "releasedAt": "2026-12-25T18:59:04Z",
+  "notes": "Live Studio v2.1.0 (build 131): Soporte completo GP Forge v38 (PC y Android) — asignación nativa de footswitches de Escenas A–H y opción 'Igual al modelo User' (255) vía TLV 0x100F, auto-inicialización de escenas E–H al seleccionarlas por primera vez, 96 modelos activos, EQ de 3 bandas en bloque NAM, 2° Efecto / Ampli alternante por escena y Split paralelo C/D.",
   "windowsUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup.exe",
   "desktop": {
     "minNativeBuild": 126,
     "hotpatch": {
       "version": "2.1.0",
-      "build": 126,
+      "build": 131,
       "url": "https://copperchain-labs.github.io/downloads/pc-hotpatch.zip",
-      "sha256": "414d59b7ba5ee695405d8dc24c62d132ce44773566da607040fa856680f90d51",
-      "size": 756728
+      "sha256": "28d0e297c701a5bbe3d7c1b7488f5711fbe7fab959d0419612b2b295bf1082ed",
+      "size": 768143
     },
     "windows": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-Windows-Setup.exe",
