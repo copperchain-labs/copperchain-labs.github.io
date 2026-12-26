@@ -1,37 +1,37 @@
 {
   "version": "2.1.0",
-  "versionCode": 131,
-  "build": 131,
-  "sha256": "71558546db09e0805cc4d8fd670b53676759442c6c6fafde73561646b7ec7efd",
-  "size": 1121757,
+  "versionCode": 132,
+  "build": 132,
+  "sha256": "321b52d5565e3ef5635a3949695531d4788012f060bf3e71a485ee23a4750709",
+  "size": 1123494,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android.apk",
   "uiHash": "2aff2fbc3c61",
-  "releasedAt": "2026-12-25T18:59:04Z",
-  "notes": "Live Studio v2.1.0 (build 131): Soporte completo GP Forge v38 (PC y Android) — asignación nativa de footswitches de Escenas A–H y opción 'Igual al modelo User' (255) vía TLV 0x100F, auto-inicialización de escenas E–H al seleccionarlas por primera vez, 96 modelos activos, EQ de 3 bandas en bloque NAM, 2° Efecto / Ampli alternante por escena y Split paralelo C/D.",
+  "releasedAt": "2026-12-26T13:05:00Z",
+  "notes": "Live Studio v2.1.0 (build 132): Soporte completo Goaltoday Custom Mod v0.8.4 (PC y Android) — 8 Escenas Universales A–H (MBS2 + recall CC 80), Footswitches SFU2 (22 posiciones + BASE, Bloques 1–11 y Escenas E–H), integración FX Lab por USB (.fxlab), Drop Tune nativo (perfil PRE de 32 modelos) y Delay Input L / L+R, manteniendo soporte íntegro para GP Forge v38, Goaltoday 0.8.2, GP-Snap y Stock V1.8.2.",
   "windowsUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup.exe",
   "desktop": {
-    "minNativeBuild": 126,
+    "minNativeBuild": 132,
     "hotpatch": {
       "version": "2.1.0",
-      "build": 131,
+      "build": 132,
       "url": "https://copperchain-labs.github.io/downloads/pc-hotpatch.zip",
-      "sha256": "28d0e297c701a5bbe3d7c1b7488f5711fbe7fab959d0419612b2b295bf1082ed",
-      "size": 768143
+      "sha256": "e045195e922f179d62e1562a47e5e316cb08c75eddd9870b597ca9ddc3931922",
+      "size": 771073
     },
     "windows": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-Windows-Setup.exe",
-      "sha256": "28d5192c79e6ee9b3c0d23f7b0a4662c9eecf144d796b397eb45ae4c8c1bbad1",
-      "size": 20347159
+      "sha256": "2549298c1543c3ce7e037d8d90bd644c8ec1fa93c61b423cb3083582ba53a302",
+      "size": 20438684
     },
     "macosArm64": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-macOS-AppleSilicon.dmg",
-      "sha256": "add47617e03b65feb7f8ee06fcf1bd9146a7369b5ce525fc3b74d9791c8d68fa",
-      "size": 16363236
+      "sha256": "c6b7915075fd6efcdb1a4e77c9090a49a1ad14c3f8b25e838e66545ca676972f",
+      "size": 16475011
     },
     "macosX64": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-macOS-Intel.dmg",
-      "sha256": "1f9410e2956c9f1640c60e55d3fea3e3c86a2e5d89496e7aa8ba6ca595153a43",
-      "size": 17058308
+      "sha256": "c581accd23d6fb972311513dec6333b33378352e3cc187ae5bed4b0ef810133f",
+      "size": 17079788
     }
   }
 }
