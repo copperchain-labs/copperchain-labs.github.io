@@ -1,13 +1,13 @@
 {
   "channel": "dev",
   "version": "2.1.0",
-  "versionCode": 135,
-  "build": 135,
-  "sha256": "21782a318595ed5d639f2c8b04662e904415a5fa076005de674a03a14fdde42d",
-  "size": 1126317,
+  "versionCode": 136,
+  "build": 136,
+  "sha256": "398c144f953b066a52bc8879bc86b00e4af8ac683fb1dbf79755a77af3544305",
+  "size": 1126660,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk",
   "uiHash": "8c5453e7d5b9",
-  "releasedAt": "2026-12-27T20:00:00Z",
+  "releasedAt": "2026-12-27T20:06:00Z",
   "notes": "Live Studio v2.1.0 (build 132): Soporte completo Goaltoday Custom Mod v0.8.4 (PC y Android) — 8 Escenas Universales A–H (MBS2 + recall CC 80), Footswitches SFU2 (22 posiciones + BASE, Bloques 1–11 y Escenas E–H), integración FX Lab por USB (.fxlab), Drop Tune nativo (perfil PRE de 32 modelos) y Delay Input L / L+R, manteniendo soporte íntegro para GP Forge v38, Goaltoday 0.8.2, GP-Snap y Stock V1.8.2.",
   "windowsUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup-dev.exe",
   "desktop": {
