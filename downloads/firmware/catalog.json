@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T19:25:00Z",
+  "updatedAt": "2026-12-27T20:15:00Z",
   "gpforge": {
-    "version": "v49",
-    "label": "GP Forge Custom Mod v49 (8 Escenas · 2° Efecto · Split C/D · NAM 3-Band EQ · 96 efectos)",
-    "filename": "GP200_GPForge_v49.bin",
-    "url": "https://copperchain-labs.github.io/downloads/firmware/GP200_GPForge_v49.bin",
+    "version": "v53",
+    "label": "GP Forge Custom Mod v53 (8 Escenas · 2° Efecto · Split C/D · NAM 3-Band EQ · 96 efectos)",
+    "filename": "GP200_GPForge_v53.bin",
+    "url": "https://copperchain-labs.github.io/downloads/firmware/GP200_GPForge_v53.bin",
     "size": 6519240,
-    "sha256": "3092f9b0997517a8068c2546f0f677df17d158252f1dd7a0aeaf5341a0e74a45",
+    "sha256": "4c704e6323d4efdf77fa86109f824f71f39ae7efeef5d0d17e2c973c68dfb4b0",
     "baseVersion": "V1.8.2"
   },
   "goaltoday": {
