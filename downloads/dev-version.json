@@ -1,23 +1,23 @@
 {
   "channel": "dev",
   "version": "2.1.0",
-  "versionCode": 144,
-  "build": 144,
-  "sha256": "d875a1da972ca70e6568b3cc036887c3b141a269e2fc8064aa3f00ea44a06224",
-  "size": 1148242,
+  "versionCode": 145,
+  "build": 145,
+  "sha256": "135bd047f2d3c239e3aa110bbf60f5e7d7b121f496cda63e6de7cc210b400a69",
+  "size": 1148712,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk",
-  "uiHash": "66d321428d64",
-  "releasedAt": "2026-12-29T05:19:16Z",
-  "notes": "Live Studio v2.1.0 (build 144): Integración completa del feed oficial firmado de GP Forge (versoes.json con verificación ECDSA P-256 + SHA-256, soporte v57 estable y versiones de prueba en PC y Android), conservación automática de tus 32 NAMs al actualizar GP Forge, catálogo v57 (97 efectos incl. GP PATTERN TREM) y controles avanzados GP Forge v40–v57 (Balance global, CTRL por escena, colores LED de FS1–FS8 y footswitches momentáneos).",
+  "uiHash": "46fd14d2e517",
+  "releasedAt": "2026-12-29T05:29:28Z",
+  "notes": "Live Studio v2.1.0 (build 145): Fix crítico de conexión USB-C en Android (bloqueo seguro con ReentrantLock en keepAlivePing, eliminación de carrera con el servicio en segundo plano y botón USB único corregido), además del feed oficial firmado de GP Forge v57, conservación de NAMs y controles v40–v57.",
   "windowsUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup-dev.exe",
   "desktop": {
     "minNativeBuild": 132,
     "hotpatch": {
       "version": "2.1.0",
-      "build": 145,
+      "build": 146,
       "url": "https://copperchain-labs.github.io/downloads/pc-hotpatch.zip",
-      "sha256": "a401e86deadb0710b4712b0edc8c085b5b2092108a2d5b19e4cf17b10e21669a",
-      "size": 798822
+      "sha256": "18be75ca397c1dc946e980797e972def1235e456818fa8de1bd950645d21bdae",
+      "size": 798852
     },
     "windows": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-Windows-Setup.exe",
