@@ -13,10 +13,10 @@
     "minNativeBuild": 132,
     "hotpatch": {
       "version": "2.1.0",
-      "build": 142,
+      "build": 143,
       "url": "https://copperchain-labs.github.io/downloads/pc-hotpatch.zip",
-      "sha256": "e3c0fd3e33080e097ce57c3be5678b2cf4c1a3d3c6b76e07fc5292988735ec6a",
-      "size": 792445
+      "sha256": "0546d7946e5f04d00f41b78fb6502ddd16b0ddb906ad2008431d322c2b3eff3e",
+      "size": 792468
     },
     "windows": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-Windows-Setup.exe",
