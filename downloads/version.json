@@ -1,22 +1,22 @@
 {
   "version": "2.1.0",
-  "versionCode": 142,
-  "build": 142,
-  "sha256": "c4b1ca125d249f0bc9db1644d9df592dee12171927a95c91ac6c220802b42de5",
-  "size": 1137403,
+  "versionCode": 143,
+  "build": 143,
+  "sha256": "3616d33d8d3fc6d085a10bec9a6817df22ba5c39f6f7008a3184a986052e5fe0",
+  "size": 1141402,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android.apk",
-  "uiHash": "6c383a3016e8",
-  "releasedAt": "2026-12-27T21:45:00Z",
-  "notes": "Live Studio v2.1.0 (build 132): Soporte completo Goaltoday Custom Mod v0.8.4 (PC y Android) — 8 Escenas Universales A–H (MBS2 + recall CC 80), Footswitches SFU2 (22 posiciones + BASE, Bloques 1–11 y Escenas E–H), integración FX Lab por USB (.fxlab), Drop Tune nativo (perfil PRE de 32 modelos) y Delay Input L / L+R, manteniendo soporte íntegro para GP Forge v38, Goaltoday 0.8.2, GP-Snap y Stock V1.8.2.",
+  "uiHash": "f238e49defed",
+  "releasedAt": "2026-12-29T05:03:11Z",
+  "notes": "Live Studio v2.1.0 (build 143): Fix presets .prst silenciosos al importar/subir en Android (push atómico con sanitización de bloque VOL y carga en vivo automática), fix Issue #2 (listas de opciones en blanco en GP Forge v53 como Key de GPF Pitch Fix + renombrar y elegir banco/slot al guardar presets), conexión USB-C 100% automática en 2do plano con botón único y detección mejorada de USB/bootloader en el instalador de firmware.",
   "windowsUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup.exe",
   "desktop": {
     "minNativeBuild": 132,
     "hotpatch": {
       "version": "2.1.0",
-      "build": 143,
+      "build": 144,
       "url": "https://copperchain-labs.github.io/downloads/pc-hotpatch.zip",
-      "sha256": "0546d7946e5f04d00f41b78fb6502ddd16b0ddb906ad2008431d322c2b3eff3e",
-      "size": 792468
+      "sha256": "da9a9fcddac8e46992d07f7335a21d0f916275f2bcfd76ebef0f508794442ca5",
+      "size": 792966
     },
     "windows": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-Windows-Setup.exe",
