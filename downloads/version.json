@@ -1,22 +1,22 @@
 {
   "version": "2.1.0",
-  "versionCode": 143,
-  "build": 143,
-  "sha256": "3616d33d8d3fc6d085a10bec9a6817df22ba5c39f6f7008a3184a986052e5fe0",
-  "size": 1141402,
+  "versionCode": 144,
+  "build": 144,
+  "sha256": "d875a1da972ca70e6568b3cc036887c3b141a269e2fc8064aa3f00ea44a06224",
+  "size": 1148242,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android.apk",
-  "uiHash": "f238e49defed",
-  "releasedAt": "2026-12-29T05:03:11Z",
-  "notes": "Live Studio v2.1.0 (build 143): Fix presets .prst silenciosos al importar/subir en Android (push atómico con sanitización de bloque VOL y carga en vivo automática), fix Issue #2 (listas de opciones en blanco en GP Forge v53 como Key de GPF Pitch Fix + renombrar y elegir banco/slot al guardar presets), conexión USB-C 100% automática en 2do plano con botón único y detección mejorada de USB/bootloader en el instalador de firmware.",
+  "uiHash": "66d321428d64",
+  "releasedAt": "2026-12-29T05:19:16Z",
+  "notes": "Live Studio v2.1.0 (build 144): Integración completa del feed oficial firmado de GP Forge (versoes.json con verificación ECDSA P-256 + SHA-256, soporte v57 estable y versiones de prueba en PC y Android), conservación automática de tus 32 NAMs al actualizar GP Forge, catálogo v57 (97 efectos incl. GP PATTERN TREM) y controles avanzados GP Forge v40–v57 (Balance global, CTRL por escena, colores LED de FS1–FS8 y footswitches momentáneos).",
   "windowsUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup.exe",
   "desktop": {
     "minNativeBuild": 132,
     "hotpatch": {
       "version": "2.1.0",
-      "build": 144,
+      "build": 145,
       "url": "https://copperchain-labs.github.io/downloads/pc-hotpatch.zip",
-      "sha256": "da9a9fcddac8e46992d07f7335a21d0f916275f2bcfd76ebef0f508794442ca5",
-      "size": 792966
+      "sha256": "a401e86deadb0710b4712b0edc8c085b5b2092108a2d5b19e4cf17b10e21669a",
+      "size": 798822
     },
     "windows": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-Windows-Setup.exe",
