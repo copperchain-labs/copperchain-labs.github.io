@@ -1,22 +1,22 @@
 {
   "version": "2.1.0",
-  "versionCode": 145,
-  "build": 145,
-  "sha256": "135bd047f2d3c239e3aa110bbf60f5e7d7b121f496cda63e6de7cc210b400a69",
-  "size": 1148712,
+  "versionCode": 146,
+  "build": 146,
+  "sha256": "4d015b9454538b7a726665ee8c1ef200e2f1e4e1f8e78ed3d5d3d3a5af702f9e",
+  "size": 1171173,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android.apk",
-  "uiHash": "46fd14d2e517",
-  "releasedAt": "2026-12-29T05:29:28Z",
-  "notes": "Live Studio v2.1.0 (build 145): Fix crítico de conexión USB-C en Android (bloqueo seguro con ReentrantLock en keepAlivePing, eliminación de carrera con el servicio en segundo plano y botón USB único corregido), además del feed oficial firmado de GP Forge v57, conservación de NAMs y controles v40–v57.",
+  "uiHash": "f8768afdf54c",
+  "releasedAt": "2026-12-31T02:23:03Z",
+  "notes": "Live Studio v2.1.0 (build 146): Reconocimiento nativo de Obsidian Worship v2.1 (catálogo 1:1 de 195 efectos, 5 SnapTone OD bakeados en Ámbar, 32 NAM A2 en Cyan unificados en AMP/DST y 22 IRs Worship), motor de IA desactivado temporalmente, opción de vista de cadena completa (2 filas) en PC y mejoras del selector/flasher Android.",
   "windowsUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup.exe",
   "desktop": {
     "minNativeBuild": 132,
     "hotpatch": {
       "version": "2.1.0",
-      "build": 146,
+      "build": 147,
       "url": "https://copperchain-labs.github.io/downloads/pc-hotpatch.zip",
-      "sha256": "18be75ca397c1dc946e980797e972def1235e456818fa8de1bd950645d21bdae",
-      "size": 798852
+      "sha256": "b5c0a855038bcc5223fbc07c66304df80b11d681910be1e50e3975eb0afff9e0",
+      "size": 825056
     },
     "windows": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-Windows-Setup.exe",
