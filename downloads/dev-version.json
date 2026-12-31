@@ -1,23 +1,23 @@
 {
   "channel": "dev",
   "version": "2.1.0",
-  "versionCode": 146,
-  "build": 146,
-  "sha256": "4d015b9454538b7a726665ee8c1ef200e2f1e4e1f8e78ed3d5d3d3a5af702f9e",
-  "size": 1171173,
+  "versionCode": 147,
+  "build": 147,
+  "sha256": "6227f22b3ca5cc1b5c74bd2c2bb1b6f9f96b0da11701074582134948dd34059a",
+  "size": 1171405,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android-dev.apk",
-  "uiHash": "f8768afdf54c",
-  "releasedAt": "2026-12-31T02:23:03Z",
-  "notes": "Live Studio v2.1.0 (build 146): Reconocimiento nativo de Obsidian Worship v2.1 (catálogo 1:1 de 195 efectos, 5 SnapTone OD bakeados en Ámbar, 32 NAM A2 en Cyan unificados en AMP/DST y 22 IRs Worship), motor de IA desactivado temporalmente, opción de vista de cadena completa (2 filas) en PC y mejoras del selector/flasher Android.",
+  "uiHash": "34261a221c9c",
+  "releasedAt": "2026-12-31T02:48:14Z",
+  "notes": "Live Studio v2.1.0 (build 147): Fix de detección USB de Goaltoday Custom Mod (timeout MXE1 HELLO subido a 550/650 ms según spec oficial 0.8.5), detección automática de Custom 0.8.5 vía SN01 (7/8) y auto-actualización dinámica con caché corto de 5 min.",
   "windowsUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup-dev.exe",
   "desktop": {
     "minNativeBuild": 132,
     "hotpatch": {
       "version": "2.1.0",
-      "build": 147,
+      "build": 148,
       "url": "https://copperchain-labs.github.io/downloads/pc-hotpatch.zip",
-      "sha256": "b5c0a855038bcc5223fbc07c66304df80b11d681910be1e50e3975eb0afff9e0",
-      "size": 825056
+      "sha256": "34b00b7e415c7fd12fa21bc9eabb040cd7c4bed111ec1155b2267904252c241f",
+      "size": 825058
     },
     "windows": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-Windows-Setup.exe",
