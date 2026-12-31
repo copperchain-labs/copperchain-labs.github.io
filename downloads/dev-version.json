@@ -21,18 +21,23 @@
     },
     "windows": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-Windows-Setup.exe",
-      "sha256": "2549298c1543c3ce7e037d8d90bd644c8ec1fa93c61b423cb3083582ba53a302",
-      "size": 20438684
+      "sha256": "0b3ac9c1dcb83be1933e497d9e7402a830893b120fde2247ba8527beb3a0b627",
+      "size": 20590192
     },
     "macosArm64": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-macOS-AppleSilicon.dmg",
-      "sha256": "c6b7915075fd6efcdb1a4e77c9090a49a1ad14c3f8b25e838e66545ca676972f",
-      "size": 16475011
+      "sha256": "25d082de75a3ba4849174885394749943dd90956d39bbcd95c7cd33fc47dc2c4",
+      "size": 16685328
     },
     "macosX64": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-macOS-Intel.dmg",
-      "sha256": "c581accd23d6fb972311513dec6333b33378352e3cc187ae5bed4b0ef810133f",
-      "size": 17079788
+      "sha256": "4f0260049f6cfe330dc94277920f1337435069d7526f693b5c98b71416fe1c30",
+      "size": 17244923
+    },
+    "linuxX64": {
+      "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-Linux-x86_64.tar.gz",
+      "sha256": "576082509d2efdf34ef75c5cd95e14d9a090de91f57c8b796f10c3aa0d9e442e",
+      "size": 24066600
     }
   }
 }
