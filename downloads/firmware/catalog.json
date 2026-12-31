@@ -10,12 +10,12 @@
     "baseVersion": "V1.8.2"
   },
   "obsidian": {
-    "version": "v4.4",
-    "label": "GP Obsidian v4.4 (212 FX incl. Gate SC · 22 IRs · 13 NAM A2 únicos + 19 libres · 8 Escenas A-H · UI OLED)",
-    "filename": "GP200_OBSIDIAN_v4.4.bin",
-    "url": "https://copperchain-labs.github.io/downloads/firmware/GP200_OBSIDIAN_v4.4.bin",
+    "version": "v4.5",
+    "label": "GP-Vento v4.5 (212 FX incl. Gate SC · 22 IRs · 13 NAM A2 únicos + 19 libres · Cyan default · 8 Escenas A-H)",
+    "filename": "GP200_VENTO_v4.5.bin",
+    "url": "https://copperchain-labs.github.io/downloads/firmware/GP200_VENTO_v4.5.bin",
     "size": 6519240,
-    "sha256": "a78c063681ed32d249bc86d562d03e6a4b957b43a4c1d8d30a28335e55d2ae93",
+    "sha256": "149549dffcf190eefcbd94d1816c4bba5f5ec16dfea7c71036e316310f1a6ba7",
     "baseVersion": "V1.8.2"
   },
   "goaltoday": {

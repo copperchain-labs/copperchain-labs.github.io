@@ -1,22 +1,22 @@
 {
   "version": "2.1.0",
-  "versionCode": 152,
-  "build": 152,
-  "sha256": "ba9065a811c114e9642d7bd62f691a5a9bef6ec0cd322b9154c78dbd27e1c57f",
-  "size": 1174796,
+  "versionCode": 153,
+  "build": 153,
+  "sha256": "911eba08132b07ce45313b2afad604a8e437fc3792b48a2c5e70c36e7c67e2d6",
+  "size": 1174838,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android.apk",
-  "uiHash": "4460d3ab4640",
-  "releasedAt": "2026-12-31T18:00:56Z",
-  "notes": "Live Studio v2.1.0 (Android b152 · PC hotpatch b154 · GP Obsidian v4.4): Gate SC en NR[3], tabla de descripciones PPH5 ampliada a 312 slots (271/271 limpias, sin cortes ni corrupción), timeouts MXE1 800/1000/1200ms para Goaltoday 0.8.5 en Android.",
+  "uiHash": "bb59eaa60527",
+  "releasedAt": "2026-12-31T18:19:06Z",
+  "notes": "Live Studio v2.1.0 (Android b153 · PC hotpatch b155 · GP-Vento v4.5): Mod renombrado a GP-Vento, tema Cyan por defecto al iniciar (cambiable en GLOBAL → Display), Gate SC y 271/271 descripciones limpias en PPH5.",
   "windowsUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup.exe",
   "desktop": {
     "minNativeBuild": 132,
     "hotpatch": {
       "version": "2.1.0",
-      "build": 154,
+      "build": 155,
       "url": "https://copperchain-labs.github.io/downloads/pc-hotpatch.zip",
-      "sha256": "dcdc544f6c85e3bdeda576788f742d7a47ad986650b84554bb65e69980fa15fc",
-      "size": 828128
+      "sha256": "da79d18e1ec895870575725dc4d25fbd04a8eb7df20aedc1a0981617b9dd71ab",
+      "size": 828118
     },
     "windows": {
       "url": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup.exe",
