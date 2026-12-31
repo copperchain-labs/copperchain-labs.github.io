@@ -1,22 +1,22 @@
 {
   "version": "2.1.0",
-  "versionCode": 151,
-  "build": 151,
-  "sha256": "3ee440d3b9a3e2b16714012450bedb4e826923069f1dd709ef411883db5da51f",
-  "size": 1174804,
+  "versionCode": 152,
+  "build": 152,
+  "sha256": "ba9065a811c114e9642d7bd62f691a5a9bef6ec0cd322b9154c78dbd27e1c57f",
+  "size": 1174796,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android.apk",
-  "uiHash": "ceba8c2f0c8c",
-  "releasedAt": "2026-12-31T17:33:07Z",
-  "notes": "Live Studio v2.1.0 (Android b151 · PC hotpatch b152): Fix crítico de conexión USB en PC (KeyError 'nativeCode' en obsidian-worship-catalog.json), GP Obsidian v4.2 con nombres neutrales en los 12 IRs de artistas y guiño en la descripción.",
+  "uiHash": "4460d3ab4640",
+  "releasedAt": "2026-12-31T18:00:56Z",
+  "notes": "Live Studio v2.1.0 (Android b152 · PC hotpatch b154 · GP Obsidian v4.4): Gate SC en NR[3], tabla de descripciones PPH5 ampliada a 312 slots (271/271 limpias, sin cortes ni corrupción), timeouts MXE1 800/1000/1200ms para Goaltoday 0.8.5 en Android.",
   "windowsUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup.exe",
   "desktop": {
     "minNativeBuild": 132,
     "hotpatch": {
       "version": "2.1.0",
-      "build": 153,
+      "build": 154,
       "url": "https://copperchain-labs.github.io/downloads/pc-hotpatch.zip",
-      "sha256": "72e0d50b18f5a68bdc8fae17a68f3de50736ffc6968eb0fd1f19e97bfed26edd",
-      "size": 828133
+      "sha256": "dcdc544f6c85e3bdeda576788f742d7a47ad986650b84554bb65e69980fa15fc",
+      "size": 828128
     },
     "windows": {
       "url": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup.exe",

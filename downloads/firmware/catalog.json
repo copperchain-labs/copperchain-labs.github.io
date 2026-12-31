@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:15:00Z",
+  "updatedAt": "2026-12-31T17:40:00Z",
   "gpforge": {
     "version": "v57",
     "label": "GP Forge Custom Mod v57 (Feed oficial firmado · 8 Escenas · 2° Efecto · Split C/D · 97 efectos incl. GP Pattern Trem)",
@@ -9,9 +9,18 @@
     "sha256": "6ef0ba33d7ad0c245d5cfb9a502fcd7d780f9452ee6d7d91027a25a341032c76",
     "baseVersion": "V1.8.2"
   },
+  "obsidian": {
+    "version": "v4.4",
+    "label": "GP Obsidian v4.4 (212 FX incl. Gate SC · 22 IRs · 13 NAM A2 únicos + 19 libres · 8 Escenas A-H · UI OLED)",
+    "filename": "GP200_OBSIDIAN_v4.4.bin",
+    "url": "https://copperchain-labs.github.io/downloads/firmware/GP200_OBSIDIAN_v4.4.bin",
+    "size": 6519240,
+    "sha256": "a78c063681ed32d249bc86d562d03e6a4b957b43a4c1d8d30a28335e55d2ae93",
+    "baseVersion": "V1.8.2"
+  },
   "goaltoday": {
-    "version": "0.8.4",
-    "label": "Goaltoday Custom 0.8.4 (Open-source mod · NAM + IR + Escenas + Looper)",
+    "version": "0.8.5",
+    "label": "Goaltoday Custom 0.8.5 (Open-source mod · NAM + IR + Escenas + Looper)",
     "filename": "Custom_0.8.4.bin",
     "url": "https://copperchain-labs.github.io/downloads/firmware/Custom_0.8.4.bin",
     "size": 6488468,
