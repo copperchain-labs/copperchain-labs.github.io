@@ -1,22 +1,22 @@
 {
   "version": "2.1.0",
-  "versionCode": 150,
-  "build": 150,
-  "sha256": "76a784434f58f27016502af1976d2ff94a3def04467b32ebb52111db1799db42",
-  "size": 1174807,
+  "versionCode": 151,
+  "build": 151,
+  "sha256": "3ee440d3b9a3e2b16714012450bedb4e826923069f1dd709ef411883db5da51f",
+  "size": 1174804,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android.apk",
-  "uiHash": "d7c69e3f12ef",
-  "releasedAt": "2026-12-31T09:49:04Z",
-  "notes": "Live Studio v2.1.0 (Android b150 · PC hotpatch b151): Mod renombrado a GP Obsidian en PC y Android, detección robusta de Goaltoday Custom 0.8.5 (SN01 7/8 con reintentos) y lectura real del tag OBSIDIAN-vX.Y.",
+  "uiHash": "ceba8c2f0c8c",
+  "releasedAt": "2026-12-31T17:20:53Z",
+  "notes": "Live Studio v2.1.0 (Android b151 · PC hotpatch b152): Fix crítico de conexión USB en PC (KeyError 'nativeCode' en obsidian-worship-catalog.json), GP Obsidian v4.2 con nombres neutrales en los 12 IRs de artistas y guiño en la descripción.",
   "windowsUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup.exe",
   "desktop": {
     "minNativeBuild": 132,
     "hotpatch": {
       "version": "2.1.0",
-      "build": 151,
+      "build": 152,
       "url": "https://copperchain-labs.github.io/downloads/pc-hotpatch.zip",
-      "sha256": "555dcc2aef55e620200158d40a8f8360e44529958151c6b5125f57f0ba87f430",
-      "size": 827663
+      "sha256": "b676ba713abec128d120d1d7e48f654b4bfb1c8212d562600f99aa49a379925e",
+      "size": 828064
     },
     "windows": {
       "url": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup.exe",
