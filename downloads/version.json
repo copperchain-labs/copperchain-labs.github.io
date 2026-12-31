@@ -1,37 +1,37 @@
 {
   "version": "2.1.0",
-  "versionCode": 147,
-  "build": 147,
-  "sha256": "6227f22b3ca5cc1b5c74bd2c2bb1b6f9f96b0da11701074582134948dd34059a",
-  "size": 1171405,
+  "versionCode": 148,
+  "build": 148,
+  "sha256": "8cbcbc7d10f1d4897b7e0a2aa288e889a67698163302815eeb02ced0d817ee51",
+  "size": 1173524,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android.apk",
-  "uiHash": "34261a221c9c",
-  "releasedAt": "2026-12-31T02:48:14Z",
-  "notes": "Live Studio v2.1.0 (build 147): Fix de detección USB de Goaltoday Custom Mod (timeout MXE1 HELLO subido a 550/650 ms según spec oficial 0.8.5), detección automática de Custom 0.8.5 vía SN01 (7/8) y auto-actualización dinámica con caché corto de 5 min.",
+  "uiHash": "f6b8356b3faa",
+  "releasedAt": "2026-12-31T09:30:32Z",
+  "notes": "Live Studio v2.1.0 (Android b148 · PC hotpatch b149): Actualizador de PC/Android corregido (tag OBSIDIAN-vX.Y y orden numérico de versiones), etiqueta unificada a Obsidian, soporte para Obsidian v4.1 (guardado persistente de nombres de escena LSN1) y descarga remota pública verificada.",
   "windowsUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup.exe",
   "desktop": {
     "minNativeBuild": 132,
     "hotpatch": {
       "version": "2.1.0",
-      "build": 148,
+      "build": 149,
       "url": "https://copperchain-labs.github.io/downloads/pc-hotpatch.zip",
-      "sha256": "34b00b7e415c7fd12fa21bc9eabb040cd7c4bed111ec1155b2267904252c241f",
-      "size": 825058
+      "sha256": "6fadbb8ee669967bf3c23aa596b15f36320fff1bb1d52a39c7e1b8a83710574e",
+      "size": 827160
     },
     "windows": {
-      "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-Windows-Setup.exe",
-      "sha256": "0b3ac9c1dcb83be1933e497d9e7402a830893b120fde2247ba8527beb3a0b627",
-      "size": 20590192
+      "url": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup.exe",
+      "sha256": "4d6664dc3b58ebe234f9261dfb35584277157e327cc50468f1b4144450dbbd2f",
+      "size": 20602543
     },
     "macosArm64": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-macOS-AppleSilicon.dmg",
-      "sha256": "25d082de75a3ba4849174885394749943dd90956d39bbcd95c7cd33fc47dc2c4",
-      "size": 16685328
+      "sha256": "24d9dfa9e1f2c9ccb79fd38fa030a98aa8c9ab5ab92f14bff9c0cbaef7a8c933",
+      "size": 16691586
     },
     "macosX64": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-macOS-Intel.dmg",
-      "sha256": "4f0260049f6cfe330dc94277920f1337435069d7526f693b5c98b71416fe1c30",
-      "size": 17244923
+      "sha256": "8adfc41d571fb0e5714703f5601da8e2544966d17d5d4b26d041dba35aec8417",
+      "size": 17297698
     },
     "linuxX64": {
       "url": "https://github.com/copperchain-labs/Live-Studio/releases/download/v2.1.0/Live-Studio-Linux-x86_64.tar.gz",
