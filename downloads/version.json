@@ -1,22 +1,22 @@
 {
   "version": "2.1.0",
-  "versionCode": 148,
-  "build": 148,
-  "sha256": "8cbcbc7d10f1d4897b7e0a2aa288e889a67698163302815eeb02ced0d817ee51",
-  "size": 1173524,
+  "versionCode": 149,
+  "build": 149,
+  "sha256": "65dc0a253fff359eaff6703b23aeb8e9f89b031e641d94e2e547a34922dff1f5",
+  "size": 1174506,
   "apkUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Android.apk",
-  "uiHash": "f6b8356b3faa",
-  "releasedAt": "2026-12-31T09:30:32Z",
-  "notes": "Live Studio v2.1.0 (Android b148 · PC hotpatch b149): Actualizador de PC/Android corregido (tag OBSIDIAN-vX.Y y orden numérico de versiones), etiqueta unificada a Obsidian, soporte para Obsidian v4.1 (guardado persistente de nombres de escena LSN1) y descarga remota pública verificada.",
+  "uiHash": "abe00924ae22",
+  "releasedAt": "2026-12-31T09:39:11Z",
+  "notes": "Live Studio v2.1.0 (Android b149 · PC hotpatch b150): Obsidian v4.1 agregado como opción nativa en el instalador de Android (con descarga directa y preservación de NAMs) y reconocimiento real del tag OBSIDIAN-vX.Y en PC y Android (sin versiones viejas hardcodeadas).",
   "windowsUrl": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup.exe",
   "desktop": {
     "minNativeBuild": 132,
     "hotpatch": {
       "version": "2.1.0",
-      "build": 149,
+      "build": 150,
       "url": "https://copperchain-labs.github.io/downloads/pc-hotpatch.zip",
-      "sha256": "6fadbb8ee669967bf3c23aa596b15f36320fff1bb1d52a39c7e1b8a83710574e",
-      "size": 827160
+      "sha256": "5e0c14c1cf5604247805ac85538b0861b14364428162cf9b5c1d6168682d2f87",
+      "size": 827662
     },
     "windows": {
       "url": "https://copperchain-labs.github.io/downloads/Live-Studio-Windows-Setup.exe",
